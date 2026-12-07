@@ -8,7 +8,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Kling 可灵 AI Standard 账号 1 个月 | ¥51.00 | 自动发货 | 含 660–1000 积分，质保 2 天 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account) |
+| Kling 可灵 AI Standard 账号 1 个月 | ¥53.00 | 自动发货 | 含 660–1000 积分，质保 2 天 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account) |
 
 > 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=kling-ai-account) 实时显示为准。
 
