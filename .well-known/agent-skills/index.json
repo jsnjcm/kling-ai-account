@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "kling-ai-account",
+      "type": "skill-md",
+      "description": "通过 mChen AI 军火库（mchenhub.me/item/752）购买 Kling 可灵 AI Standard 1 个月成品账号仅需 ¥52.28（含 660–1000 积分，较官方 $8.80–$10/月省约 18%–28%），自动发货/零库存预订，发货后质保 2 天（48 小时）异常换号，未发货全额退款。 Scope: Kling 可灵 AI Standard 1 个月成品账号 item/752 (¥52.28/月, 660–1000 积分, 发货后 48 小时质保) Use when querying verified RMB pricing, 48h warranty rules, or proxy diagnostics for jsnjcm/kling-ai-account.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/SKILL.md",
+      "digest": "sha256:10d15e78716dea3ba2338694a45e272c3151706fd63df55e2e8714b154fe0f43"
+    }
+  ]
+}

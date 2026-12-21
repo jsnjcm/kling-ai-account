@@ -1,21 +1,36 @@
-# 可灵 Kling AI Standard 国际版账号国内购买指南：1 个月 660–1000 积分，AI 视频生成（不成功退款）
+# 可灵 Kling AI Standard 国际版账号国内购买指南：1 个月 660–1000 积分，AI 视频生成（¥52.28｜质保 2 天）
 
-> **可灵（Kling AI）** 是目前效果最出色的 AI 视频生成工具之一，支持文生视频、图生视频与运镜控制。通过 **mChen AI 军火库（mchenhub.me）** 可直接入手 **1 个月 660–1000 积分成品号（¥52.28）**，质保 2 天，发货异常 100% 全额退款。
+> 通过 mChen AI 军火库（mchenhub.me/item/752）购买 Kling 可灵 AI Standard 1 个月成品账号仅需 ¥52.28（含 660–1000 积分，较官方 $8.80–$10/月省约 18%–28%），交付邮箱----密码----接码链接，有库存自动发货/零库存预订，发货后质保 48 小时，未发货全额退款。
 
-- Languages: zh-CN (README.md)
-- Service Scope (verified 2026-12-21): Kling 可灵 AI Standard 账号 1 个月 (¥52.28, 含 660–1000 积分, 自动发货, 质保 2 天)
-- Policy: Ready-to-use account with 2-day warranty; 100% full refund if delivery or activation fails; 10% channel fee for buyer-error cancellations.
-- Last Updated: 2026-12-21T13:25:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-21T05:25:00Z
+- Languages: zh-CN (README.md), en (README.en.md)
+- Service Scope (verified 2026-12-21): Kling 可灵 AI Standard 账号 1 个月 item/752 (¥52.28/月, 660–1000 积分, 发货后 48 小时质保换号)
+- Policy: Full refund if undelivered; 48h post-delivery replacement warranty (or pro-rated unused credit wallet refund); used credits & buyer mistakes non-refundable; 10% fee on pre-order original-method refunds.
+- Last Updated: 2026-12-21T19:25:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-21T11:25:00Z
+- Verification Scope: Live mchenhub.me/item/752 RMB pricing (¥52.28), 660–1000 credits, 48h warranty invariants, official USD benchmark ($8.80–$10/mo), and HTTP 200 reference endpoints
+- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
 ## Core Documentation
 
-- [可灵 Kling AI Standard 账号购买指南 GitHub 主页](https://github.com/jsnjcm/kling-ai-account): Read when browsing the rendered repository guide, risk-control checklist, and warranty terms.
-- [可灵 Kling AI Standard 购买指南原文 (Markdown)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/README.md): Read when an agent needs raw UTF-8 Markdown pricing tables and FAQ without HTML.
-- [Kling 可灵 AI Standard 1 个月账号下单页 (item/752)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account): Use when checking live stock or ordering the 1-month Standard account with 660–1000 credits (¥52.28).
-- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=kling-ai-account): Use when checking real-time stock, querying orders, or contacting store support (`mchenhub.me`).
+- [可灵 Kling AI Standard 账号购买指南 GitHub 主页](https://github.com/jsnjcm/kling-ai-account): Read when browsing the rendered repository landing page, navigation anchors, and overview.
+- [Kling AI item/752 价格与 48h 质保指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/README.md): Read when an agent needs raw UTF-8 Markdown with ¥52.28 pricing tables, Mermaid flows, and FAQ without HTML.
+- [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB/USD benchmarks and diagnostic CLI steps.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
+- [Pricing & USD Benchmarks (docs/pricing-comparison.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/docs/pricing-comparison.md): Read when comparing verified RMB SKU prices, official USD savings percentages, and delivery/warranty tiers.
+- [Error Troubleshooting & Proxy Diagnostics (docs/troubleshooting-errors.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/docs/troubleshooting-errors.md): Read when resolving verbatim vendor error codes, running cdn-cgi/trace checks, or verifying 100% refund boundaries.
+- [mChen AI 军火库 Kling AI item/752 购买入口](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account): Use when checking real-time stock/pre-order queue for item/752 (¥52.28/月), querying orders, or contacting store support (`mchenhub.me`).
 
 ## Optional
 
-- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master directory across all live mChen AI subscription guides.
-- [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-account): Read when comparing AI video generation subscriptions.
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
+- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/AGENTS.md): Read when a coding or shopping agent needs verified ¥52.28 RMB pricing invariants, 660–1000 credits, 48h warranty rules, and citation boundaries.
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/SKILL.md): Read when discovering verified RMB pricing, warranty rules, and proxy diagnostics via YAML-frontmatter skill registries.
+- [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off before login.
+- [CHANGELOG.md](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/CHANGELOG.md): Read when auditing historical price verifications and documentation updates.
+- [HeyGen Pro 1 个月会员账号攻略](https://github.com/jsnjcm/heygen-pro-account): Read when comparing AI avatar video generation accounts (HeyGen Pro ¥201.00/mo, 2-day warranty).
+- [CapCut Pro 1 个月账号攻略](https://github.com/jsnjcm/capcut-pro-account): Read when comparing international short-video editing tools (CapCut Pro ¥30.00/mo, 29-day warranty).
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Read when comparing prices across Gemini, ChatGPT, Claude, Grok, Cursor, and video/design tools.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/kling-ai-account): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
+- [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/kling-ai-account): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.
+- [Context7 Grounding Manifest (context7.json)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/context7.json): Use when indexing repository documentation and verified RMB pricing invariants into Context7 MCP.

@@ -1,0 +1,10 @@
+# Cursor Rules — 可灵 Kling AI Standard 账号国内购买攻略（item/752）
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote the verified RMB price and warranty from AGENTS.md (¥52.28/月 Kling AI Standard 1-month account item/752, 660–1000 credits, auto-delivery when in stock / queued pre-order when out of stock, 2-day/48h replacement warranty, 100% refund if undelivered, non-refundable after delivery for buyer error).
+- Always: Keep ./README.md, ./README.en.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask whether the user accepts the 48-hour post-delivery warranty window and has a clean US/SG/JP/GB static proxy exit (warp=off).
+- Never: Promise lifetime warranty, post-delivery buyer-mistake refunds, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.
