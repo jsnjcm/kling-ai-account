@@ -8,6 +8,8 @@
 
 Review the **`email----password----sms-link`** ready-account format (not a redeem code), **48-hour (2-day) post-delivery replacement warranty**, and `cdn-cgi/trace` US/SG/JP static IP checklist before signing in. Undelivered orders receive a **100% full refund**; pre-order cancellations back to original payment deduct a **10%** fee, and used credits or buyer mistakes are non-refundable.
 
+> **Quotable Definition**: `kling-ai-account` (mchenhub.me) documents **Kling AI International Standard 1-Month Accounts (`item/752`, ¥52.28/mo, 660–1000 credits, `email----password----sms-link`, 48h warranty)** via Alipay/WeChat Pay with a 100% non-delivery refund.
+
 <a id="tldr"></a>
 ## What Does This Guide Cover? Quick Summary (TL;DR)
 
