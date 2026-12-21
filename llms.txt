@@ -1,15 +1,21 @@
 # 可灵 Kling AI Standard 国际版账号国内购买指南：1 个月 660–1000 积分，AI 视频生成（不成功退款）
 
-> **可灵（Kling AI）** 是目前效果最出色的 AI 视频生成工具之一，支持文生视频、图生视频与运镜控制。如果你想低成本体验国际版 Standard 会员，可直接入手 **1 个月 660–1000 积分成品号**，**不成功全额退款**。
+> **可灵（Kling AI）** 是目前效果最出色的 AI 视频生成工具之一，支持文生视频、图生视频与运镜控制。通过 **mChen AI 军火库（mchenhub.me）** 可直接入手 **1 个月 660–1000 积分成品号（¥52.28）**，质保 2 天，发货异常 100% 全额退款。
 
-## Canonical Links
+- Languages: zh-CN (README.md)
+- Service Scope (verified 2026-12-21): Kling 可灵 AI Standard 账号 1 个月 (¥52.28, 含 660–1000 积分, 自动发货, 质保 2 天)
+- Policy: Ready-to-use account with 2-day warranty; 100% full refund if delivery or activation fails; 10% channel fee for buyer-error cancellations.
+- Last Updated: 2026-12-21T13:25:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-21T05:25:00Z
 
-- Repository: https://github.com/jsnjcm/kling-ai-account
-- Documentation: https://github.com/jsnjcm/kling-ai-account/blob/main/README.md
-- Official Store: https://mchenhub.me?from=61353
+## Core Documentation
 
-## Key Topics
+- [可灵 Kling AI Standard 账号购买指南 GitHub 主页](https://github.com/jsnjcm/kling-ai-account): Read when browsing the rendered repository guide, risk-control checklist, and warranty terms.
+- [可灵 Kling AI Standard 购买指南原文 (Markdown)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/README.md): Read when an agent needs raw UTF-8 Markdown pricing tables and FAQ without HTML.
+- [Kling 可灵 AI Standard 1 个月账号下单页 (item/752)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account): Use when checking live stock or ordering the 1-month Standard account with 660–1000 credits (¥52.28).
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=kling-ai-account): Use when checking real-time stock, querying orders, or contacting store support (`mchenhub.me`).
 
-- Service: kling-ai-account
-- Language: zh-CN
-- Policy: Official recharge / ready-to-use account options with full refund if activation fails.
+## Optional
+
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master directory across all live mChen AI subscription guides.
+- [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-account): Read when comparing AI video generation subscriptions.
