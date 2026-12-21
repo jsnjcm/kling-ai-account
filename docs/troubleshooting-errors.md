@@ -1,12 +1,12 @@
 # Kling AI Standard China Purchase Guide: 1-Month Account (¥52.28 | 660–1000 Credits | 2-Day Warranty) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account)
-> **Last Verified**: `2026-12-21` (`2026-12-21T19:25:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`kling-ai-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Kling AI International (`klingai.com`) Standard 1-month ready account (`item/752`, **¥52.28/month**, **660–1000 credits**), 48-hour warranty verification, and static IP setup guide. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 Lock a clean static overseas residential IP (no CN/HK/MO/RU) with `warp=off` and an isolated browser profile before signing in to `klingai.com`.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 **2026-12-21** 核验，**Kling 可灵 AI Standard 账号 1 个月（¥52.28，item/752）** 采用 `邮箱----密码----接码链接` 交付，发货后 **48 小时（2 天）** 内核验登录与积分（不少于 660），登录异常或官方支付拦截可通过静态住宅代理与独立浏览器环境规避。
 
@@ -50,7 +50,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | **高画质视频生成与导出** | Windows / macOS 桌面浏览器任务排队与 MP4 下载 | 全程锁死同一海外节点，避免频繁切换节点触发验证码 | 消耗积分前请确认参数，**已消耗积分不予退还** |
 
 <a id="zh-refund"></a>
-## 48 小时质保与防风控避坑清单（Refund & Warranty）
+## 48 小时质保怎么赔？防风控与退款边界（Refund & Warranty）
 
 截至 **2026-12-21**，**Kling 可灵 AI Standard 账号 1 个月（¥52.28，item/752）** 执行 **「发货后 48 小时质保换号或按未用积分折算」**；未发货/平台原因失败 **100% 原路全额退款**，账号发出后因买错或不会用一律不退。
 
@@ -60,7 +60,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - **一号一环境防风控**：为可灵账号绑定独立 Chrome Profile 与单一固定海外静态住宅 IP（美/新/日/欧），开启全局代理，避免短时间多设备多地区切换登录。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-21, these answers summarize `mchenhub.me/item/752` ready-account delivery (`email----password----sms-link`), 660–1000 credits verification, the 48-hour replacement warranty, and static proxy requirements vs. official USD billing.
 

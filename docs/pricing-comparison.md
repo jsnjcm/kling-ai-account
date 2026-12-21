@@ -1,12 +1,12 @@
 # Kling AI Standard China Purchase Guide: 1-Month Account (¥52.28 | 660–1000 Credits | 2-Day Warranty) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account)
-> **Last Verified**: `2026-12-21` (`2026-12-21T19:25:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`kling-ai-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Kling AI International (`klingai.com`) Standard 1-month ready-to-use account (`item/752`, **¥52.28/month**, **660–1000 credits**, `email----password----sms-link` format) purchase, 48-hour replacement warranty, and static IP setup guide for creators in China. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account).
 
 <a id="invariants"></a>
-## Verified Pricing & Refund Invariants (English Summary)
+## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
 - Kling 可灵 AI Standard 账号 1 个月 (`item/752`): **¥52.28 / 月** (660–1000 credits; `email----password----sms-link` ready account, not a redeem code; ~18% below official $8.80/mo ~¥63.80 and ~28% below $10/mo list ~¥72.50; auto-delivery when in stock, queued pre-order when zero stock).
 - 质保 2 天（48 小时）：发货后 **48 小时内**如遇无法登录、账号无 Standard 套餐或积分少于 **660**，凭订单号与报错截图联系客服换号（无可换账号时按剩余未用积分折算退至余额）；已用积分不退，超 48 小时不质保。
