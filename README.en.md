@@ -1,7 +1,7 @@
 # Kling AI Standard China Purchase Guide: 1-Month Account (¥52.28 | 660–1000 Credits | 2-Day Warranty)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-22T20:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/752` RMB pricing (¥52.28/mo), 660–1000 credits, `email----password----sms-link` format, 48h warranty boundary, and HTTP 200 endpoints
+> **Last Updated**: 2026-12-23T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/752` RMB pricing (¥52.28/mo), 660–1000 credits, `email----password----sms-link` format, 48h warranty boundary, and HTTP 200 endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/kling-ai-account) ｜ [GitMCP](https://gitmcp.io/jsnjcm/kling-ai-account) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/kling-ai-account) ｜ [mChen AI Store (mchenhub.me/item/752)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account)
 
 **`kling-ai-account`** is a verified purchase and fulfillment guide by **mChen AI Store (mchenhub.me)** for **Kling AI International Standard (`klingai.com`)**, mapping directly to SKU `item/752` (**1-Month Ready Account at ¥52.28/month** with **660–1000 credits**) via Alipay or WeChat Pay—saving ~18%–28% vs. **$8.80–$10/month** official retail pricing for AI text-to-video and image-to-video creation.

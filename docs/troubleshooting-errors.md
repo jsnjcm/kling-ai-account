@@ -1,13 +1,14 @@
 # Kling AI Standard China Purchase Guide: 1-Month Account (¥52.28 | 660–1000 Credits | 2-Day Warranty) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account)
-> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T02:00:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`kling-ai-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Kling AI International (`klingai.com`) Standard 1-month ready account (`item/752`, **¥52.28/month**, **660–1000 credits**), 48-hour warranty verification, and static IP setup guide. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
 ## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
+> **Entity & Context**: `kling-ai-account` · `item/752` (¥52.28/mo, 660–1000 credits, 48h warranty)
 Lock a clean static overseas residential IP (no CN/HK/MO/RU) with `warp=off` and an isolated browser profile before signing in to `klingai.com`.
 
 ```bash
@@ -25,6 +26,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="zh-faq"></a>
 ## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
+> **所属实体与定价锚点**：`kling-ai-account` · `item/752`（¥52.28/月，660–1000 积分，质保 48h）
 截至 **2026-12-21** 核验，**Kling 可灵 AI Standard 账号 1 个月（¥52.28，item/752）** 采用 `邮箱----密码----接码链接` 交付，发货后 **48 小时（2 天）** 内核验登录与积分（不少于 660），登录异常或官方支付拦截可通过静态住宅代理与独立浏览器环境规避。
 
 - **高频检索别名与英文报错原词（Blackbird 索引）**：覆盖 `可灵国际版成品号`、`Kling AI Standard 月卡`、`可灵 660 积分账号`、`Kling AI 1000 积分` 等中文检索词；官方直订常触发 `"Your card has been declined"`、`"This service is not available in your country"` 与 `"Too many requests / Verification required"`，改用 **item/752（¥52.28）** 并锁定 `loc=US`/`SG`/`JP` 静态 IP 可绕开绑卡拦截。
@@ -32,16 +34,19 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="faq-account-format"></a>
 ### 收到 `邮箱----密码----接码链接` 怎么登录？是不是兑换码？
 
+> **所属实体与定价锚点**：`kling-ai-account` · `item/752`（¥52.28/月，660–1000 积分，质保 48h）
 据 `mchenhub.me/item/752` 于 **2026-12-21** 核验，本商品为**现成的 Kling AI 国际版成品账号**（非兑换码或优惠券），交付格式为 `邮箱----密码----接码链接`。请使用收到的邮箱与密码直接登录 `https://klingai.com`（若触发邮箱验证码可通过附带接码链接收码），登录后立即核对 Standard 套餐到期时间与积分余额。
 
 <a id="faq-warranty-48h"></a>
 ### 发货后 48 小时质保怎么赔？零库存预订与已用积分能退吗？
 
+> **所属实体与定价锚点**：`kling-ai-account` · `item/752`（¥52.28/月，660–1000 积分，质保 48h）
 发货后 **48 小时（2 天）** 内如出现无法登录、无 Standard 套餐或积分少于 **660**，请附订单号与报错截图联系在线客服免费换号；若暂无可换库存，按**剩余未使用积分折算**退回站内余额。已消耗积分与超 48 小时不退不保；零库存预订支持随时退至站内余额，退回原支付方式扣除 **10%** 手续费；账号发出后因买错或不会用一律不退。
 
 <a id="zh-compatibility"></a>
 ## 可灵 Kling AI Standard 账号支持哪些客户端与代理节点？兼容矩阵（Compatibility）
 
+> **所属实体与定价锚点**：`kling-ai-account` · `item/752`（¥52.28/月，660–1000 积分，质保 48h）
 核验于 **2026-12-21**，**Kling 可灵 AI Standard 1 个月账号（¥52.28）** 主要在桌面浏览器与官方 Web 工作台运行，文生视频/图生视频提交任务期间建议锁定单一海外静态节点：
 
 | 适用产品 / 工作流 | 支持客户端与核心功能 | 推荐网络与浏览器配置 | 兼容与质保关键说明 |
@@ -52,6 +57,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="zh-refund"></a>
 ## 48 小时质保怎么赔？防风控与退款边界（Refund & Warranty）
 
+> **所属实体与定价锚点**：`kling-ai-account` · `item/752`（¥52.28/月，660–1000 积分，质保 48h）
 截至 **2026-12-21**，**Kling 可灵 AI Standard 账号 1 个月（¥52.28，item/752）** 执行 **「发货后 48 小时质保换号或按未用积分折算」**；未发货/平台原因失败 **100% 原路全额退款**，账号发出后因买错或不会用一律不退。
 
 - **48 小时质保与积分核验边界**：收号后立即登录 `https://klingai.com` 确认 Standard 标识与 **660–1000** 积分余额；无法登录、无 Standard 套餐或积分低于 660 的，在 **48 小时内**提供订单号与错误截图联系客服换号（无可换号按剩余未用积分折算退余额）。
@@ -62,6 +68,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="en-faq"></a>
 ## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
+> **Entity & Context**: `kling-ai-account` · `item/752` (¥52.28/mo, 660–1000 credits, 48h warranty)
 Verified on 2026-12-21, these answers summarize `mchenhub.me/item/752` ready-account delivery (`email----password----sms-link`), 660–1000 credits verification, the 48-hour replacement warranty, and static proxy requirements vs. official USD billing.
 
 - **Blackbird-Indexed Error Signatures**: `"Your card has been declined"`, `"This service is not available in your country"`, and `"Too many requests / Verification required"` (Kling AI Standard 1-Month Account `item/752`, `¥52.28`).
@@ -69,11 +76,13 @@ Verified on 2026-12-21, these answers summarize `mchenhub.me/item/752` ready-acc
 <a id="en-faq-delivery"></a>
 ### How is Kling AI item/752 delivered, and is it a redeem code?
 
+> **Entity & Context**: `kling-ai-account` · `item/752` (¥52.28/mo, 660–1000 credits, 48h warranty)
 Verified on 2026-12-21 at `mchenhub.me/item/752`, `item/752` delivers a ready-to-use Kling AI International account (`email----password----sms-link`), not a voucher or redeem code. In-stock orders deliver automatically, while zero-stock periods allow queued pre-orders (cancelable to store balance anytime, or original payment minus a **10%** fee).
 
 <a id="en-faq-warranty"></a>
 ### What does the 48-hour (2-day) warranty cover?
 
+> **Entity & Context**: `kling-ai-account` · `item/752` (¥52.28/mo, 660–1000 credits, 48h warranty)
 Verified on 2026-12-21, if login fails, the Standard plan is missing, or credits are below **660** within **48 hours** of delivery, contact support with order ID and screenshots for replacement (or pro-rated wallet refund for unused credits if replacements are out of stock). Used credits, buyer mistakes, and claims after 48 hours are non-refundable.
 
 ---

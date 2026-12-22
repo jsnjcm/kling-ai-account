@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-21): Kling 可灵 AI Standard 账号 1 个月 item/752 (¥52.28/月, 660–1000 积分, 发货后 48 小时质保换号)
 - Policy: Full refund if undelivered; 48h post-delivery replacement warranty (or pro-rated unused credit wallet refund); used credits & buyer mistakes non-refundable; 10% fee on pre-order original-method refunds.
-- Last Updated: 2026-12-22T20:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T12:00:00Z
+- Last Updated: 2026-12-23T02:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T18:00:00Z
 - Verification Scope: Live mchenhub.me/item/752 RMB pricing (¥52.28), 660–1000 credits, 48h warranty invariants, official USD benchmark ($8.80–$10/mo), and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 

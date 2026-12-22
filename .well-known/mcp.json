@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/kling-ai-account",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) purchase and setup guide for Kling AI Standard 1-Month Ready Account (item/752, ¥52.28/month, 660–1000 credits, ~18%–28% below $8.80–$10/month USD billing, 48h replacement warranty).",
   "url": "https://gitmcp.io/jsnjcm/kling-ai-account",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 5780,
-        "approx_tokens": 1445
+        "bytes": 6345,
+        "approx_tokens": 1587
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 8253,
-        "approx_tokens": 2064
+        "bytes": 9264,
+        "approx_tokens": 2316
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 29243,
-        "approx_tokens": 7311
+        "bytes": 29597,
+        "approx_tokens": 7400
       },
       {
         "path": "llms-full.txt",
