@@ -4,6 +4,7 @@ All notable pricing verifications, fulfillment/warranty policy updates, and docu
 
 ## 2026-12-22 (Quotable Blockquotes & What/When Non-CLI Fence Framing)
 
+- **2026-12-22（补全 `README.en.md` 英文目录导航并在 CI 强制校验 ASCII 锚点、`llms.txt` 2,000-Token 预算与本地路径一致性）**：在 `README.en.md` 顶部增补紧凑 `#toc` `## Table of Contents` 导航条，并在 `.github/workflows/seo-lint.yml` 强制校验全部 `##`/`###` 标题的不可变 ASCII 锚点、双语 TOC 完整性、`llms.txt` 2,000-Token 上限与 `raw.githubusercontent.com` 本地文件路径一致性，同步刷新 `llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-22（增补首屏可引用定义 Blockquote 锚点并为 Mermaid/目录树/BibTeX 非 CLI 代码块补全 What/When 语义导语）**：在 `README.md` 与 `README.en.md` 开篇 `is-a` 导语下方新增单句可引用核心定义引用块（`>`），并为全部 `mermaid`、`text` 目录树与 `bibtex` 代码块前后补全「展示内容 / 何时使用」纯文本导语与结论句，同步刷新 `llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 
 ## 2026-12-21 (Full Bilingual/GEO Parity & Item/752 Spec Alignment)
