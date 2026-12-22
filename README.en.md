@@ -1,7 +1,7 @@
 # Kling AI Standard China Purchase Guide: 1-Month Account (¥52.28 | 660–1000 Credits | 2-Day Warranty)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-23T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/752` RMB pricing (¥52.28/mo), 660–1000 credits, `email----password----sms-link` format, 48h warranty boundary, and HTTP 200 endpoints
+> **Last Updated**: 2026-12-23T07:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/752` RMB pricing (¥52.28/mo), 660–1000 credits, `email----password----sms-link` format, 48h warranty boundary, and HTTP 200 endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/kling-ai-account) ｜ [GitMCP](https://gitmcp.io/jsnjcm/kling-ai-account) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/kling-ai-account) ｜ [mChen AI Store (mchenhub.me/item/752)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account)
 
 **`kling-ai-account`** is a verified purchase and fulfillment guide by **mChen AI Store (mchenhub.me)** for **Kling AI International Standard (`klingai.com`)**, mapping directly to SKU `item/752` (**1-Month Ready Account at ¥52.28/month** with **660–1000 credits**) via Alipay or WeChat Pay—saving ~18%–28% vs. **$8.80–$10/month** official retail pricing for AI text-to-video and image-to-video creation.
@@ -41,7 +41,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## How Much Does Kling AI Standard 1-Month Account Cost in China?
 
-Verified on 2026-12-21 at `mchenhub.me/item/752`, a **Kling AI Standard 1-Month Ready Account** costs **¥52.28/month** via Alipay or WeChat Pay (`email----password----sms-link`) with **660–1000 credits**, a **48-hour (2-day)** warranty, and 100% refund if undelivered.
+Verified on 2026-12-23 at `mchenhub.me/item/752`, a **Kling AI Standard 1-Month Ready Account** costs **¥52.28/month** via Alipay or WeChat Pay (`email----password----sms-link` delivery) with **660–1000 credits**, a **48-hour (2-day)** replacement or pro-rated unused credit wallet refund warranty, and a 100% full refund if undelivered.
 
 | Product / Tier | Reference Price | Fulfillment | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
@@ -53,12 +53,12 @@ Verified on 2026-12-21 at `mchenhub.me/item/752`, a **Kling AI Standard 1-Month 
 <a id="official-benchmarks"></a>
 ### How Does ¥52.28 Compare to Official Kling AI USD Billing?
 
-Benchmarked on 2026-12-21 against [Kling AI International (`klingai.com`)](https://klingai.com) Standard billing ($8.80/month regular ~¥63.80/mo, $10/month list ~¥72.50/mo, 660 credits/mo at 1 USD ≈ 7.25 RMB), the **¥52.28/month** account saves ~18%–28% via Alipay/WeChat with 660–1000 credits and zero foreign-card declines.
+Benchmarked on 2026-12-23 against [Kling AI International (`klingai.com`)](https://klingai.com) Standard billing ($8.80/month regular ~¥63.80/mo, $10/month list ~¥72.50/mo, 660 credits/mo at 1 USD ≈ 7.25 RMB), the **¥52.28/month** `item/752` account saves **~18%–28%** via Alipay or WeChat Pay with 660–1000 credits and zero foreign-card declines.
 
 <a id="comparison"></a>
 ## Kling AI Standard Ready Account vs. Official USD Billing: Which Fits Best?
 
-Compared on 2026-12-21 against [Kling AI International (`klingai.com`)](https://klingai.com) ($8.80–$10/mo), the **¥52.28/month** `item/752` account eliminates foreign card rejections while providing 660–1000 credits and a clear 48-hour post-delivery verification policy:
+Compared on 2026-12-23 against [Kling AI International (`klingai.com`)](https://klingai.com) ($8.80–$10/mo, 660 credits/mo), the **¥52.28/month** `item/752` ready account eliminates foreign card rejections via Alipay or WeChat Pay while providing 660–1000 credits and a clear 48-hour post-delivery replacement or pro-rated wallet refund policy:
 
 | Comparison Metric | Kling AI Standard Account (`item/752`, ¥52.28) | Official USD Standard Plan ($8.80–$10 / mo) | Recommendation |
 | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Compared on 2026-12-21 against [Kling AI International (`klingai.com`)](https://
 <a id="compatibility"></a>
 ## Which Browsers and Network Exits Work with Kling AI?
 
-Verified on 2026-12-21, `klingai.com` monitors session IP consistency during prompt submission, video rendering, and MP4 export. Maintain one fixed US, SG, JP, or GB static residential exit (`warp=off`) inside an isolated Chrome profile.
+Verified on 2026-12-23, `klingai.com` monitors session IP consistency during prompt submission, AI video rendering, and MP4 export. Maintain one fixed US, SG, JP, or GB static residential exit (`warp=off`) inside an isolated Chrome profile, and avoid switching nodes or using CN/HK exits.
 
 | Workflow | Supported Client | Recommended Network & Isolation | Compatibility & Warranty Note |
 | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ Ordering Kling AI Standard (`item/752`, ¥52.28) takes three verified steps as o
 
 > 🛠️ **Dedicated Troubleshooting Sub-Doc**: [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) — Verbatim vendor error fixes, `cdn-cgi/trace` diagnostics, and refund boundaries.
 
-Verified on 2026-12-21, these answers summarize `mchenhub.me/item/752` ready-account delivery (`email----password----sms-link`), 660–1000 credits verification, the 48-hour replacement warranty, and static proxy requirements vs. official USD billing.
+Verified on 2026-12-23, these buyer policy answers summarize `mchenhub.me/item/752` ready-account delivery (`email----password----sms-link`), 660–1000 credits verification at first login, the 48-hour replacement or pro-rated unused credit wallet refund warranty, 100% undelivered refunds, non-refundable used credits, and static proxy requirements vs. official USD billing.
 
 - **Blackbird-Indexed Error Signatures**: `"Your card has been declined"`, `"This service is not available in your country"`, and `"Too many requests / Verification required"` (Kling AI Standard 1-Month Account `item/752`, `¥52.28`).
 
