@@ -1,7 +1,7 @@
 # Kling AI Standard China Purchase Guide: 1-Month Account (¥52.28 | 660–1000 Credits | 2-Day Warranty) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account)
-> **Last Verified**: `2026-12-22` (`2026-12-22T19:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`kling-ai-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Kling AI International (`klingai.com`) Standard 1-month ready-to-use account (`item/752`, **¥52.28/month**, **660–1000 credits**, `email----password----sms-link` format) purchase, 48-hour replacement warranty, and static IP setup guide for creators in China. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account).
 

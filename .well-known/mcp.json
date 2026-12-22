@@ -12,7 +12,14 @@
   "capabilities": {
     "tools": true,
     "resources": true,
-    "prompts": false
+    "prompts": false,
+    "extensions": {
+      "io.modelcontextprotocol/skills": {
+        "directoryRead": false,
+        "progressive_disclosure": true,
+        "default_entry": "skill://kling-ai-account/SKILL.md"
+      }
+    }
   },
   "authentication": {
     "required": false
@@ -36,8 +43,8 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5555,
-        "approx_tokens": 1389
+        "bytes": 5643,
+        "approx_tokens": 1411
       },
       {
         "path": "AGENTS.md",
@@ -72,15 +79,23 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 29272,
-        "approx_tokens": 7318
+        "bytes": 29243,
+        "approx_tokens": 7311
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 34808,
-        "approx_tokens": 8702
+        "bytes": 34824,
+        "approx_tokens": 8706
       }
-    ]
+    ],
+    "skills": {
+      "spec": "SEP-2640",
+      "llms_txt_section": "## Skills",
+      "index": ".well-known/agent-skills/index.json",
+      "uri": "skill://kling-ai-account/SKILL.md",
+      "summary": "Kling AI Standard 1-Month (¥52.28, item/752, 660–1,000 credits, 2-day warranty) via mchenhub.me. Load SKILL.md for delivery & refund rules.",
+      "summary_approx_tokens": 36
+    }
   }
 }

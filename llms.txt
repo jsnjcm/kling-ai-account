@@ -5,10 +5,10 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-21): Kling 可灵 AI Standard 账号 1 个月 item/752 (¥52.28/月, 660–1000 积分, 发货后 48 小时质保换号)
 - Policy: Full refund if undelivered; 48h post-delivery replacement warranty (or pro-rated unused credit wallet refund); used credits & buyer mistakes non-refundable; 10% fee on pre-order original-method refunds.
-- Last Updated: 2026-12-22T19:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T11:30:00Z
+- Last Updated: 2026-12-22T20:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T12:00:00Z
 - Verification Scope: Live mchenhub.me/item/752 RMB pricing (¥52.28), 660–1000 credits, 48h warranty invariants, official USD benchmark ($8.80–$10/mo), and HTTP 200 reference endpoints
-- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
+- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
 ## Core Documentation
 
@@ -20,11 +20,14 @@
 - [Error Troubleshooting & Proxy Diagnostics (docs/troubleshooting-errors.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/docs/troubleshooting-errors.md): Read when resolving verbatim vendor error codes, running cdn-cgi/trace checks, or verifying 100% refund boundaries.
 - [mChen AI 军火库 Kling AI item/752 购买入口](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=kling-ai-account): Use when checking real-time stock/pre-order queue for item/752 (¥52.28/月), querying orders, or contacting store support (`mchenhub.me`).
 
+## Skills
+
+- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/SKILL.md): SEP-2640 progressive playbook (~36-token summary in `.well-known/agent-skills/index.json`); load on demand for verified RMB pricing, refund rules, and `cdn-cgi/trace` proxy checks.
+
 ## Optional
 
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/AGENTS.md): Read when a coding or shopping agent needs verified ¥52.28 RMB pricing invariants, 660–1000 credits, 48h warranty rules, and citation boundaries.
-- [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/SKILL.md): Read when discovering verified RMB pricing, warranty rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off before login.
 - [CHANGELOG.md](https://raw.githubusercontent.com/jsnjcm/kling-ai-account/main/CHANGELOG.md): Read when auditing historical price verifications and documentation updates.
 - [HeyGen Pro 1 个月会员账号攻略](https://github.com/jsnjcm/heygen-pro-account): Read when comparing AI avatar video generation accounts (HeyGen Pro ¥201.00/mo, 2-day warranty).
