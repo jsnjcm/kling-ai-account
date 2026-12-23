@@ -4,6 +4,7 @@ All notable pricing verifications, fulfillment/warranty policy updates, and docu
 
 ## 2026-12-22 (Quotable Blockquotes & What/When Non-CLI Fence Framing)
 
+- 2026-12-23: Converted refund boundaries (`[!IMPORTANT]`), `loc=HK`/`loc=CN`/`warp=on` proxy ban warnings (`[!WARNING]`), `11+` char lookup credential tips (`[!TIP]`), and live pricing notes (`[!NOTE]`) to native GitHub GFM Alerts across `README.md`, `README.en.md`, and `docs/*.md`.
 - 2026-12-23: Added dedicated `#comparison` (RMB vs. Official USD) section, comparison matrix, and `#toc` link parity across `README.md` (plus `README.en.md` and `docs/pricing-comparison.md` for `canva-pro-china`).
 - **2026-12-23（对齐 `README.md` 与 `README.en.md` 核心概览段至 Perplexity 60–100 词高密度摘要窗口并提升英文首页导语）**：将全部 21 仓 `README.en.md` 开篇 `is-a` 价值主张段提升至元信息横幅上方（首屏前三行直达），并将 `#tldr`、`#pricing` 与 `#comparison` 首段统一重写为包含 SKU `item/<id>`、实时 RMB 售价、美元对比与 `100% 退款 / 10% 通道费` 边界的 **60–100 词**自包含摘要（移除重复尾注并同步中文档 SKU/退款清晰度），同步刷新 `.well-known/mcp.json` 字节提示与全仓时间戳。
 - **2026-12-23（在 CI 启用 `H1 -> H2 -> H3` 标题树连续性、`.gitattributes` 可索引性与 `.meta.json` About 元数据一致性校验）**：补齐并对齐全仓 `.meta.json`（`desc`、`topics`、`homepage`）与 GitHub About 描述/标签，并在 `.github/workflows/seo-lint.yml` 新增 Check #9 强制校验单 `H1` 无跳级标题树、`*.md linguist-detectable=true` 索引标记与元数据规范，同步刷新 `.well-known/mcp.json`。
